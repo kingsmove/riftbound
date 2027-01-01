@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 android {
   namespace 'com.kingsmove.riftbound'
   compileSdk 34
-  defaultConfig { applicationId 'com.kingsmove.riftbound'; minSdk 24; targetSdk 34; versionCode 4030; versionName '4.03' }
+  defaultConfig { applicationId 'com.kingsmove.riftbound'; minSdk 24; targetSdk 34; versionCode 4420; versionName '4.42' }
   buildTypes { debug { minifyEnabled false } }
   aaptOptions { noCompress 'html' }
 }
